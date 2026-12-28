@@ -1,0 +1,40 @@
+CLINIQUE SALAM ESPOIR - SITE WEB (Accueil + A propos)
+
+CONTENU DU DOSSIER
+  index.html            la page du site
+  css/style.css         le style (couleurs, mise en page, animations)
+  js/main.js            les animations et le menu
+  assets/images/        logo + photos de la couverture + image de partage
+  favicon.svg           petite icône de l'onglet
+  robots.txt            consignes pour Google
+
+POUR TESTER SUR TON ORDINATEUR
+  Double-clique sur index.html (garde les dossiers ensemble).
+
+POUR METTRE EN LIGNE (3 solutions)
+  1) Netlify : va sur app.netlify.com/drop et glisse le DOSSIER decompresse.
+  2) Cloudflare Pages : cree un projet et envoie le dossier.
+  3) Hebergeur classique : envoie TOUT le contenu dans le dossier public_html (cPanel ou FTP).
+  Important : index.html doit etre a la racine, avec css/, js/ et assets/ a cote.
+
+A FAIRE AVANT LA MISE EN LIGNE
+  [ ] Dans index.html, remplacer VOTRE-DOMAINE.com (4 fois, balises "og:") par le vrai nom de domaine
+      -> c'est ce qui affiche la belle carte quand on partage le lien sur WhatsApp
+  [ ] Confirmer le numero 01 91 52 09 55 et les horaires 24 h/24
+  [ ] Confirmer le nombre de professionnels (45)
+  [ ] Remplacer les images generees par de vraies photos de la clinique
+  [ ] Ajouter les vraies sections : Galerie, Temoignages, Rendez-vous
+  [ ] Ajouter les pages Mentions legales et Confidentialite
+
+REMPLACER LES PHOTOS DE LA COUVERTURE
+  Garde les memes noms : hero-1.webp, hero-2.webp, hero-3.webp
+  Taille : 1920x1080, format WebP ou JPG, moins de 300 Ko chacune.
+  Mets le sujet a DROITE de l'image (le texte est a gauche).
+
+LES CADRES "Photo a placer ici" (equipe, galerie, temoignages)
+  Envoie les photos a Claude pour les integrer proprement.
+
+SECTION A PROPOS (4 sequences : identite, mission, engagements, plateau technique)
+  [ ] Confirmer avec la clinique la phrase "prise en charge avant le reglement"
+  [ ] Confirmer les 3 engagements (securite, qualite, amelioration continue : tires du tableau de mission)
+  [ ] Remplacer le cadre "Photo a placer ici" de l'equipe par une vraie photo
